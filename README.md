@@ -1,4 +1,6 @@
 # Hi, I'm Aki 👋
+
+**[See my portfolio: akijharju.github.io](https://akijharju.github.io)**
  
 I'm a data and AI engineering student at Kajaani University of Applied Sciences (KAMK), based in the Tampere region, Finland. I bring 10+ years of professional experience in education.
  
@@ -18,8 +20,8 @@ I'm now moving into data engineering and applied AI. I enjoy taking messy, real-
 A data platform that analyses the punctuality of trains departing from Tampere using open data from the Digitraffic API. Python ingestors load raw JSON into DuckDB, dbt builds Bronze, Silver and Gold layers with tests and documentation, and Evidence dashboards show delays and reliability trends by route.
 `Python` `DuckDB` `dbt` `Evidence` `Docker` `uv`
  
-### 🕳️ [Manhole Cover Detection](https://github.com/akijharju/kaivonkannet)
-Object detection model for classifying manhole covers and their maintenance needs from about 10,000 images. I built a reproducible data pipeline from annotations to YOLO format and compared YOLO11 and RT-DETR. The best model reached mAP50-95 0.74, with precision 0.93 and recall 0.96.
+### 🕳️ [Manhole Cover Detection](https://akijharju.github.io/projects/manhole-covers.html) *(team project)*
+Computer vision for recognising manhole covers and assessing their maintenance needs from about 10,000 images. I focused on image annotation, the data pipeline, and training and evaluating the YOLO11 and RT-DETR models. The best model reached mAP50-95 0.74, with precision 0.93 and recall 0.96.
 `Python` `YOLO11` `RT-DETR` `Computer vision`
  
 ### 📋 [JobTrack](https://github.com/akijharju/JobTrack)
