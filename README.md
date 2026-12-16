@@ -38,4 +38,4 @@ Analysis of over 30 million rows of indoor positioning data from shopping carts.
  
 - Studying data and AI engineering at KAMK
 - Building a HomeLab data platform on my own server (Home Assistant data, PostgreSQL, dbt, local language models)
-- Looking for a data engineering or data/AI internship or junior role in the Tampere region
+- Looking for an internship or junior role as a data or AI engineer in the Tampere region
